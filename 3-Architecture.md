@@ -1,1 +1,1 @@
-placeholder text
+Den konceptuella arkitekturen över hela systemet
