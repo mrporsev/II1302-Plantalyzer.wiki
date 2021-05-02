@@ -1,4 +1,4 @@
-##Positioning
+
 
 ### Problem Statement
 > Our product will solve the problem of taking care and maintaning plotted plants for both beginners and those with more experience. With plantalyzer is the risk of the plants dying reduced, which saves the users from both emotional and economical damage.
