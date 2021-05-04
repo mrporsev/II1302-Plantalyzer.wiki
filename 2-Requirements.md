@@ -1,9 +1,9 @@
-## Goal
+## Goals
 With the Plantalyzer Web App our project aims to give plant owners a better understanding of the environment of a potted plant. Through data visualization, an easy to use interface and some other small features even a person who accidentally kills any potted plant within a week can gain valuable insights on the living conditions of their potted plants and take steps to make life better for their plant, and life better for themself as well.
 
 We will not create a physical sensor - sensor data will be simulated. 
 
-As a Minimal Viable Product, the Plantalyzer web app should let users log into and manage their own account, the user should be able to add a sensor to their account and access the data
+As a Minimal Viable Product, the Plantalyzer web app should let users log into and manage their own account, the user should be able to add a sensor to their account and access the data.
 
 ## Functional Requirements
 Functional Requirements are described as Use Cases, providing a visible and clear functionality for the user. More Use Cases than those listed below will be added in the future.
@@ -22,4 +22,8 @@ Non functional requirements will better the user experience, but not in ways tha
 * Since it's difficult to simulate real time data updates, the sensor data page will have a button to fetch data (or rather, generate randomized data) for the data visualization.
 * If we can manage to incorporate an IoT hub to serve as the sensor simulation, data processing will be done in the hub.
 * The sensor data should consist of four different data points: soil moisture, air humidity, temperature and brightness/light level.
-* Measuring units: soil moisture and light levels should be measured on a relative scale of 1 to 10, with 1 being the lowest and 10 being the highest. Temperature will be measured in Celsius and air humidity as a percentage of maximum saturation,
+* Measuring units: soil moisture and light levels should be measured on a relative scale of 1 to 10, with 1 being the lowest and 10 being the highest. Temperature will be measured in Celsius and air humidity as a percentage of maximum saturation.
+
+## Addendum
+The requirements outlined above are subject to possible future change and describe what we want to accomplish with Plantalyzer in the near future.
+Further requirements may be added throughout the development process.
