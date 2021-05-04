@@ -14,7 +14,7 @@ Functional Requirements are described as Use Cases, providing a visible and clea
 4. The user should be able to access general information about how the webpage works, how the sensor functions, how user data is stored, basic plant care for some common categories of house plants and how to make the best use out of a Plantalyzer sensor.
 5. Depending on what category of plant a sensor is monitoring, the sensor should raise an alert if the measured data is higher or lower than what is recommended for that plant category. This should help the user adjust the conditions for the plant by moving it closer to a light source, or giving it more or less water.
 
-
+![Some basic Use Cases](https://github.com/mrporsev/II1302/blob/main/wiki-images/Ska%CC%88rmavbild%202021-05-04%20kl.%2010.12.02.png)
 
 
 ## Non Functional Requirements
