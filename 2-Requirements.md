@@ -10,7 +10,12 @@ Functional Requirements are described as Use Cases, providing a visible and clea
 
 1. The user should be able to log into their account.
 2. The user should be able to associate a sensor to their account (not yet implemented). Doing so will add the new sensor to the list of sensors that are already associated with/monitored by this account.
-3. Read sensor data. The user should be able to log into their account, choose one associated sensor, and reach the Sensor Details page for that sensor. This is where the data collected by the sensor is visualized in detail.
+3. Read sensor data. The user should be able to log into their account, choose one associated sensor, and reach the Sensor Details page for that sensor. This is where the data collected by the sensor is visualized in detail. Doing this will help the user make more informed decisions on how to care for the plant and understand how the plant is doing.
+4. The user should be able to access general information about how the webpage works, how the sensor functions, how user data is stored, basic plant care for some common categories of house plants and how to make the best use out of a Plantalyzer sensor.
+5. Depending on what category of plant a sensor is monitoring, the sensor should raise an alert if the measured data is higher or lower than what is recommended for that plant category. This should help the user adjust the conditions for the plant by moving it closer to a light source, or giving it more or less water.
+
+
+
 
 ## Non Functional Requirements
 Non functional requirements will better the user experience, but not in ways that might be visible to the user.
