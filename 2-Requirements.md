@@ -1,5 +1,5 @@
 ## Goals
-As a Minimal Viable Product, the Plantalyzer web app should let users log into and manage their own account, the user should be able to add a sensor to their account and access the data.
+As a Minimal Viable Product, the Plantalyzer web app should let the user log into and manage their own account, the user should be able to add a sensor to their account and the user should be able to select one of the sensors already added in order to get information about the current status of the plant.
 
 ## Functional Requirements
 Functional Requirements are described as Use Cases, providing a visible and clear functionality for the user. More Use Cases than those listed below will be added in the future.
