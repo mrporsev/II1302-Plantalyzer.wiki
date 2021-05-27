@@ -7,3 +7,6 @@ The wiki page about our vision will describe what we want to accomplish with our
 3. [Architecture](https://github.com/mrporsev/II1302/wiki/3-Architecture)
 4. [Design & Implementation](https://github.com/mrporsev/II1302/wiki/4-Design-&-Implementation)
 5. [Testing](https://github.com/mrporsev/II1302/wiki/Testing)
+
+### Running the application
+The Plantalyzer application is currently not hosted on a server. In order to test the code we recommend that you download the repository and run the code locally. Information about how to do this can be found in the [README](https://github.com/mrporsev/II1302/blob/main/README.md) file.
