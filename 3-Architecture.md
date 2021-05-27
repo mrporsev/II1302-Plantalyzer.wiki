@@ -1,10 +1,10 @@
 # The conceptual architecture of the system
 
-![](https://github.com/mrporsev/II1302/blob/main/wiki-images/Screenshot 2021-05-27 at 16.44.33.png)
+![](https://github.com/mrporsev/II1302/blob/main/wiki-images/Screenshot%2021-05-27%at%16.44.33.png)
 
 # Deployment/Physical Diagram
 
-![](https://github.com/mrporsev/II1302/blob/main/wiki-images/Screenshot 2021-05-27 at 16.44.51.png)
+![](https://github.com/mrporsev/II1302/blob/main/wiki-images/Screenshot%2021-05-27%at%16.44.51.png)
 
 # Test login Use Case story
 
