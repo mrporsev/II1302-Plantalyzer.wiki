@@ -1,5 +1,5 @@
 ## Information
-This page will contain information about the design & implementation for the project.
+This page contains information about the design & implementation for the project.
 
 ## Objectives
 The aim of the approach being taken is to prevent potential merge conflicts in the version control and Github repository, as well as reducing the amount of errors occuring in the code. The development plan consists of approaches such as a flow chart, see 4. Selection of Practices, that should prevent each group member to accidentally be the reason of a merge conflict if followed properly. 
