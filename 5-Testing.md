@@ -20,7 +20,7 @@ SELECT, INSERT and other SQL statements will be used to verify that specific dat
 
 ###  UNIT TESTING
 In terms of unit testing the framework that will be utilized is [Junit 5](https://junit.org/junit5/).
-Each application generated via Jhipster is configured with the support needed to generate unit tests with Junit 5. Tests constructed in other frameworks are to be checked for compatibility with the current configuration of the the application from the Jhipster documentation.
+Each application generated via Jhipster is configured with the support needed to generate unit tests with [Junit 5](https://junit.org/junit5/). Tests constructed in other frameworks are to be checked for compatibility with the current configuration of the the application from the Jhipster documentation.
 
 
 
