@@ -7,7 +7,8 @@ Components of this this type will be tested for grammatical errors as well as ov
 ## DATABASE
 Testing of the database will be done according to ping and connectivity via the provided H2 DB interface. 
 SELECT, INSERT and other SQL statements will be used to verify that specific data can be extracted, altered, inserted and updated correctly. The procedure of this test is presented below: 
-![](C:\Users\edmund\Downloads\H2db.png)
+
+
 
 
 ##  UNIT TESTING
