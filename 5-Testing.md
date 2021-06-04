@@ -36,7 +36,7 @@ SELECT, INSERT and other SQL statements will be used to verify that specific dat
 
 
 
-**If a notice stating “Test successful” appears then the test has passed! And pressing “Connect” will then redirect to the Database.**
+**If a notice stating “Test successful” appears then the test has passed! Pressing “Connect” will then redirect to the Database.**
 
 ***
 
