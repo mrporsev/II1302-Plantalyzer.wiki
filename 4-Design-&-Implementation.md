@@ -6,9 +6,6 @@ The aim of the approach being taken is to prevent potential merge conflicts in t
 
 ## Work approach for developers: 
 
-
-![](https://media.discordapp.net/attachments/823886826431315999/836950712428396584/unknown.png?width=599&height=701)
-
 ## Summary of Approach
 ### Version Control
 The group uses Git for version control when developing the project. The intended approach is that any developer within this project will create and work on their own personal branch. This branch will be merged on a specific given time given by the head of development. When a developer is done with its tasks for the specific working period, the developer will create a pull request for merging its current working branch with the main branch, that is, the branch that consists of the resulting project that will be deployed on Heroku. The pull requests are handled by the head of development (i.e, handling potential merge conflicts). 
