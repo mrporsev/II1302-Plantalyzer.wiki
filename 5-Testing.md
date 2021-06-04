@@ -21,8 +21,22 @@ Components of this this type will be tested for grammatical errors as well as ov
 ### DATABASE
 Testing of the database will be done according to ping and connectivity via the provided H2 DB interface. 
 SELECT, INSERT and other SQL statements will be used to verify that specific data can be extracted, altered, inserted and updated correctly. The procedure of this test is presented below: 
-![](https://media.discord.net/attachments/782656062460526653/850477004772081685/H2..png?width=599&height=701)
-https://media.discordapp.net/attachments/823886826431315999/836950712428396584/unknown.png?width=599&height=701
+
+![](https://cdn.discordapp.com/attachments/782656062460526653/850477004604440636/H2..PNG)
+
+
+**To do: Press the “Test Connection” button, marked with an arrow.**
+
+
+
+
+
+
+![](https://cdn.discordapp.com/attachments/782656062460526653/850476886273556520/H2...PNG)
+
+
+
+**If a notice stating “Test successful” appears then the test has passed! And pressing “Connect” will then redirect to the Database.**
 
 ***
 
